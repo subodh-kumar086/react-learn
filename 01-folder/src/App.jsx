@@ -1,6 +1,9 @@
-function App(){
-  return 'hello'
+const App = () => {
+  return (
+    <div>
+      <h1>SUBODH KUMAR</h1>
+    </div>
+  )
 }
-
 
 export default App
